@@ -44,3 +44,16 @@ export enum Subject {
   PHYSICS = 'Физика',
   BIOLOGY = 'Биология'
 }
+
+export interface CareerQuestion {
+  id: number;
+  question: string;
+  options: string[];
+}
+
+export interface CareerResult {
+  profession: string;
+  description: string;
+  skills: string[];
+  roadmap: string[];
+}

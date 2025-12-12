@@ -1,69 +1,70 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Histolingo</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        darkMode: 'class',
-        theme: {
-          extend: {
-            colors: {
-              brand: {
-                50: '#f0f9ff',
-                100: '#e0f2fe',
-                200: '#bae6fd',
-                300: '#7dd3fc',
-                400: '#38bdf8',
-                500: '#0ea5e9', // Primary Sky Blue
-                600: '#0284c7',
-                700: '#0369a1',
-                800: '#075985',
-                900: '#0c4a6e',
-              },
-              accent: {
-                400: '#fbbf24', // Coins Gold
-                500: '#f59e0b',
-                600: '#d97706',
-              },
-              danger: {
-                500: '#ef4444', // Fire/Error
-              }
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Histolingo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
             },
-            animation: {
-              'bounce-slow': 'bounce 3s infinite',
-              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-              'wiggle': 'wiggle 1s ease-in-out infinite',
-              'dance': 'dance 2s infinite',
+            accent: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
             },
-            keyframes: {
-              wiggle: {
-                '0%, 100%': { transform: 'rotate(-3deg)' },
-                '50%': { transform: 'rotate(3deg)' },
-              },
-              dance: {
-                '0%, 100%': { transform: 'translateY(0) rotate(0)' },
-                '25%': { transform: 'translateY(-5px) rotate(-5deg)' },
-                '50%': { transform: 'translateY(0) rotate(0)' },
-                '75%': { transform: 'translateY(-5px) rotate(5deg)' },
-              }
+            danger: {
+              500: '#ef4444',
             }
           },
+          animation: {
+            'bounce-slow': 'bounce 3s infinite',
+            'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'wiggle': 'wiggle 1s ease-in-out infinite',
+            'dance': 'dance 2s infinite',
+          },
+          keyframes: {
+            wiggle: {
+              '0%, 100%': { transform: 'rotate(-3deg)' },
+              '50%': { transform: 'rotate(3deg)' },
+            },
+            dance: {
+              '0%, 100%': { transform: 'translateY(0) rotate(0)' },
+              '25%': { transform: 'translateY(-5px) rotate(-5deg)' },
+              '50%': { transform: 'translateY(0) rotate(0)' },
+              '75%': { transform: 'translateY(-5px) rotate(5deg)' },
+            }
+          }
         },
-      }
-    </script>
-    <style>
-      /* Hide scrollbar for clean UI */
-      .no-scrollbar::-webkit-scrollbar {
-        display: none;
-      }
-      .no-scrollbar {
-        -ms-overflow-style: none;
-        scrollbar-width: none;
-      }
-    </style>
+      },
+    }
+  </script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
   <script type="importmap">
 {
   "imports": {
@@ -76,10 +77,34 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/index.css">
 </head>
-  <body class="bg-brand-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden fixed inset-0 transition-colors duration-300">
-    <div id="root" class="h-full w-full"></div>
+
+<body
+  class="bg-brand-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 font-sans antialiased overflow-hidden fixed inset-0 transition-colors duration-300">
+  <div id="root" class="h-full w-full"></div>
+
+  <!-- Second Bot Button -->
+  <a href="https://t.me/mkjnhbggffdsfgccfbot" target="_blank" rel="noopener noreferrer"
+    class="fixed bottom-40 right-4 z-50 flex items-center gap-2 px-4 py-3 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 rounded-full shadow-lg border border-slate-200 dark:border-slate-700 hover:shadow-xl hover:scale-105 transition-all duration-300 group">
+    <div class="relative">
+      <div class="absolute inset-0 bg-blue-500 rounded-full animate-ping opacity-20"></div>
+      <div class="relative w-3 h-3 bg-blue-500 rounded-full border-2 border-white dark:border-slate-800"></div>
+    </div>
+    <span class="font-bold text-sm">Бот</span>
+  </a>
+
+  <!-- Technial Support Button -->
+  <a href="https://t.me/technical_support_cyber_tm_bot" target="_blank" rel="noopener noreferrer"
+    class="fixed bottom-24 right-4 z-50 flex items-center gap-2 px-4 py-3 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 rounded-full shadow-lg border border-slate-200 dark:border-slate-700 hover:shadow-xl hover:scale-105 transition-all duration-300 group">
+    <div class="relative">
+      <div class="absolute inset-0 bg-green-500 rounded-full animate-ping opacity-20"></div>
+      <div class="relative w-3 h-3 bg-green-500 rounded-full border-2 border-white dark:border-slate-800"></div>
+    </div>
+    <span class="font-bold text-sm">Тех. поддержка</span>
+  </a>
+
   <script type="module" src="/index.tsx"></script>
 </body>
+
 </html>
